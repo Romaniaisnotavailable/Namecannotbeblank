@@ -9,7 +9,8 @@
 <body>
     <div class="intro">
         <img class="logo-intro" width="220" height="120" src="/home/archtangens/Documents/M9/M9_final/Amazon_imga/amazonl.jpg" alt="">
-        </div>
+        <h1 class="title-intro">Amazon & Jeff Bezos</h1>
+    </div>
 
     <div class="main-content">
         <header>
@@ -17,6 +18,13 @@
                 <div class="mainer">
                     <!-- Тут распологаеться навигация и лого. -->
                     <img class="logo" width="300px" height="150px" src="/home/archtangens/Documents/M9/M9_final/Amazon_imga/amazonl.jpg" alt="">
+                    <nav class="nav">
+                        <a href="#bezos">Безос</a>
+                        <a href="#amazon">Amazon</a>
+                        <a href="#faq">Факты</a>
+                        <a href="#converter">Конвертер</a>
+                        <a href="#contacts">Контакты</a>
+                    </nav>
                 </div>
                 <div class="show">
                     <!-- Тут расположен сам болд гринго и информация о нём. -->
@@ -50,7 +58,7 @@
         </header>
 
         <main>
-            <div class="feature-block">
+            <div id="bezos" class="feature-block">
                 <img src="Amazon_imga/gringo_wife.jpg" width="570" height="300" class="baldi" alt="">
                 <div class="feature-content">
                     <h1 class="main-grenny">
@@ -61,7 +69,7 @@
                 </div>
             </div>
 
-            <div class="feature-block">
+            <div id="amazon" class="feature-block">
                 <img src="Amazon_imga/amazonki.jpg" width="500px" height="150px" class="amazonik" alt="">
                 <div class="feature-content">
                     <h1 class="amazon">
@@ -82,7 +90,7 @@
                 </div>
             </div>
 
-            <div class="accordion-wrapper">
+            <div id="faq" class="accordion-wrapper">
                 <button class="accordeon">Детство лысого Гринго</button>
                 <div class="accordeon_panel">
                     <p><strong>Рождение и семья:</strong> Джефф Безос родился 12 января 1964 года в Альбукерке (Нью-Мексико) под именем Джеффри Престон Йоргенсен — его матери Жаклин на тот момент было 17 лет. Когда ему исполнилось четыре года, мать вышла замуж за кубинца Мигеля Безоса, который усыновил мальчика и дал ему свою фамилию.</p>
@@ -107,7 +115,7 @@
                 </div>
             </div>
 
-            <div class="fx">
+            <div id="converter" class="fx">
                 <div class="fx__row">
                     <input type="number" class="fx__input" id="fx-amount" placeholder="Сумма" step="any">
                     <select class="fx__select" id="fx-from" aria-label="Исходная валюта">
@@ -140,7 +148,7 @@
             <h1 class="megaknight1"> товаров с  <a href="https://amazon.com">amazon</a></h1>
         </main>
 
-        <footer class="amazon-footer">
+        <footer id="contacts" class="amazon-footer">
             <div class="footer-container">
                 <div class="footer-col">
                     <h3>Amazon.com, Inc.</h3>
